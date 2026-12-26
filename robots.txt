@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kavinanthan.github.io/K10_quantum/sitemap.xml
